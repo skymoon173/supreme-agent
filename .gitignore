@@ -31,3 +31,8 @@ desktop.ini
 # 娴嬭瘯涓存椂
 test_*.txt
 *.bak
+
+# 密钥文件 (绝对不能提交)
+Github token.md
+*.token
+*token.md
