@@ -1,0 +1,33 @@
+# Rust
+/target
+**/*.rs.bk
+Cargo.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 构建产物
+*.exe
+*.dll
+*.so
+*.dylib
+
+# 日志/临时
+*.log
+*.tmp
+
+# 用户私有配置 (不提交密钥)
+# config.toml 位于 ~/.supreme-agent/ 不在仓库内，无需 ignore
+
+# 测试临时
+test_*.txt
+*.bak
